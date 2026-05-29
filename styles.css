@@ -1,0 +1,117 @@
+/*
+Joaquin Buhid
+Ingeniería Informática
+UCASAL
+Lenguajes III
+*/
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f5f7fa;
+    color: #333333;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    margin: 0;
+}
+
+.container {
+    background-color: #ffffff;
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    width: 100%;
+    max-width: 450px;
+}
+
+h2, h3 {
+    text-align: center;
+    color: #2c3e50;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+label {
+    display: block;
+    margin-bottom: 6px;
+    font-weight: 600;
+}
+
+input {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+    font-size: 14px;
+}
+
+input:focus {
+    border-color: #4a90e2;
+    outline: none;
+}
+
+button {
+    width: 100%;
+    background-color: #4a90e2;
+    color: white;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background 0.3s;
+}
+
+button:hover {
+    background-color: #357abd;
+}
+
+.seccion-preguntas {
+    margin-top: 20px;
+}
+
+#btnPreguntas {
+    background-color: #1f767e;
+    margin-bottom: 15px;
+}
+
+#btnPreguntas:hover {
+    background-color: #27ae60;
+}
+
+.bloque-respuestas {
+    background-color: #f9f9f9;
+    padding: 15px;
+    border-radius: 6px;
+    border-left: 4px solid #2ecc71;
+    margin-top: 15px;
+    text-align: left;
+}
+
+.bloque-respuestas h4 {
+    margin-top: 0;
+    color: #2c3e50;
+}
+
+.bloque-respuestas p {
+    font-size: 14px;
+    margin: 8px 0;
+}
+
+.error-message {
+    color: #e74c3c;
+    font-size: 12px;
+    margin-top: 5px;
+    display: block;
+    height: 15px;
+}
+
+.gracias-texto{
+    color: rgb(0, 0, 0);
+    background-color: rgb(111, 255, 111);
+    text-align: center;
+}

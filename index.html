@@ -1,0 +1,41 @@
+<!--
+Joaquin Buhid
+Ingeniería Informática
+UCASAL
+Lenguajes III
+-->
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inscripción al Curso</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <h2>Formulario de Inscripción</h2>
+
+        <form id="formInscripcion">
+            <label>Nombre Completo:</label>
+            <input type="text" id="nombre" class="input-nombre">
+            <span class="error-message" id="msj_nombre"></span>
+
+            <label>DNI:</label>
+            <input type="text" id="dni" class="input-dni">
+            <span class="error-message" id="msj_dni"></span> <label>Fecha de nacimiento:</label>
+            <input type="date" id="fecha_nac" class="input-edad"> <span class="error-message" id="msj_fecha_nacimiento"></span>
+
+            <button type="submit" id="btnEnviar">Registrarse</button>
+            <span class="gracias-texto" id="gracias"></span>
+            <p></p>
+            <div class="seccion-preguntas">
+            <button type="button" id="btnPreguntas">Responder Cuestionario</button>
+            <div id="resultadoPreguntas"></div>
+
+        </form>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
